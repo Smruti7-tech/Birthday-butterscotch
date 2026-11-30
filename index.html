@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For My Butterscotch ♡</title>
+  <style>
+    :root { --ink:#49334b; --pink:#f7c8d8; --cream:#fff8f1; --lilac:#e8dcff; }
+    * { box-sizing: border-box; }
+    body {
+      margin:0; min-height:100vh; overflow-x:hidden; color:var(--ink);
+      font-family: "Trebuchet MS", system-ui, sans-serif;
+      background: radial-gradient(circle at top left,#ffe2ec 0,transparent 38%),
+                  radial-gradient(circle at bottom right,#e6ddff 0,transparent 38%),var(--cream);
+    }
+    .wrap { width:min(900px,92%); margin:auto; padding:28px 0 44px; }
+    .top { display:flex; justify-content:space-between; align-items:center; gap:12px; font-size:.85rem; letter-spacing:.08em; }
+    .pill { border:1px solid #e9c7d8; background:#fff9fc; padding:8px 13px; border-radius:999px; }
+    .hero { text-align:center; padding:56px 12px 34px; }
+    .eyebrow { text-transform:uppercase; letter-spacing:.18em; font-size:.75rem; color:#a45d83; }
+    h1 { font-family: Georgia,serif; font-weight:500; font-size:clamp(2.8rem,9vw,5.8rem); line-height:1.02; margin:18px 0; }
+    h1 span { color:#c65f91; font-style:italic; }
+    .subtitle { max-width:540px; margin:0 auto; font-size:1.05rem; line-height:1.7; color:#725a75; }
+    .cake { font-size:4rem; margin:22px 0 8px; filter:drop-shadow(0 8px 12px #e8b4ce); }
+    .btn { border:0; cursor:pointer; background:#754d78; color:white; padding:15px 24px; border-radius:999px; font-size:1rem; margin-top:24px; box-shadow:0 9px 20px #b89abf55; transition:transform .2s, background .2s; }
+    .btn:hover { transform:translateY(-3px); background:#5f3d63; }
+    .letter { display:none; max-width:650px; margin:26px auto 0; padding:28px clamp(18px,5vw,42px); border:1px solid #f0d5e2; border-radius:26px; background:#ffffffc9; box-shadow:0 18px 45px #b98eb51c; text-align:left; animation:appear .7s ease both; }
+    .letter.show { display:block; }
+    .letter h2 { font-family:Georgia,serif; font-weight:500; font-size:2rem; margin:0 0 16px; }
+    .letter p { line-height:1.85; color:#654f68; }
+    .sign { text-align:right; font-family:Georgia,serif; font-size:1.25rem; color:#b34e82; margin-top:24px; }
+    .little-things { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:34px 0; }
+    .memory { background:#fffdfbba; border:1px solid #f0dce8; border-radius:20px; padding:20px 16px; text-align:center; }
+    .memory .emoji { font-size:1.8rem; }
+    .memory h3 { margin:10px 0 7px; font-size:1rem; }
+    .memory p { margin:0; color:#806b82; font-size:.9rem; line-height:1.55; }
+    .footer { text-align:center; color:#9a7b9a; font-size:.85rem; padding-top:12px; }
+    .float { position:fixed; bottom:-30px; pointer-events:none; animation:rise 6s linear forwards; opacity:.75; z-index:5; }
+    @keyframes rise { to { transform:translateY(-110vh) rotate(25deg); opacity:0; } }
+    @keyframes appear { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:translateY(0); } }
+    @media (max-width:600px) {
+      .hero { padding-top:42px; }
+      .little-things { grid-template-columns:1fr; }
+      .memory { display:flex; align-items:center; gap:14px; text-align:left; }
+      .memory .emoji { min-width:40px; }
+      .top { font-size:.72rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="top">
+      <span class="pill">a tiny corner of the internet ♡</span>
+      <span>made with love</span>
+    </div>
+
+    <section class="hero">
+      <div class="eyebrow">today is all about you</div>
+      <h1>Happy Birthday,<br><span>My Butterscotch</span> ♡</h1>
+      <p class="subtitle">A little birthday page for my favorite person—because one message didn't feel like enough.</p>
+      <div class="cake" aria-label="birthday cake">🎂</div>
+      <p class="subtitle">Ready for your surprise?</p>
+      <button class="btn" id="openBtn">Open your surprise 🎁</button>
+
+      <article class="letter" id="letter">
+        <h2>To my love,</h2>
+        <p>Happy birthdayyy! 🤍</p>
+        <p>I hope this new year of your life brings you so much happiness, good health, peace, and success. I hope your hard work takes you closer to all the things you dream about.</p>
+        <p>Thank you for making me smile in your own little ways and for making ordinary conversations feel special. I love our silly talks, our teasing, and all the little moments that are becoming memories.</p>
+        <p>Keep being you, keep taking care of yourself, and don't forget to take breaks while chasing your dreams. I hope we get to meet soon and make some real-life memories too. 🥹</p>
+        <p>Today, please smile extra. You deserve a lovely day.</p>
+        <div class="sign">Lots of love,<br>your silly girl ♡</div>
+      </article>
+    </section>
+
+    <section class="little-things" aria-label="Birthday wishes">
+      <div class="memory"><div class="emoji">🌷</div><div><h3>More happiness</h3><p>May your days be full of reasons to smile.</p></div></div>
+      <div class="memory"><div class="emoji">✨</div><div><h3>Big dreams</h3><p>May all your effort turn into beautiful things.</p></div></div>
+      <div class="memory"><div class="emoji">🫶</div><div><h3>Little moments</h3><p>More laughs, more talks, and hopefully a meeting soon.</p></div></div>
+    </section>
+
+    <div class="footer">A small surprise, made just for you ✧</div>
+  </main>
+
+  <script>
+    const button = document.getElementById("openBtn");
+    const letter = document.getElementById("letter");
+    let opened = false;
+
+    function floatHeart() {
+      const item = document.createElement("span");
+      item.className = "float";
+      item.textContent = ["♡", "✦", "💗", "✨"][Math.floor(Math.random() * 4)];
+      item.style.left = Math.random() * 100 + "vw";
+      item.style.fontSize = (18 + Math.random() * 22) + "px";
+      item.style.animationDuration = (4 + Math.random() * 3) + "s";
+      document.body.appendChild(item);
+      setTimeout(() => item.remove(), 7500);
+    }
+
+    button.addEventListener("click", () => {
+      letter.classList.add("show");
+      button.textContent = opened ? "Read it again ♡" : "Surprise opened! 💌";
+      opened = true;
+      for (let i = 0; i < 18; i++) setTimeout(floatHeart, i * 90);
+      letter.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+  </script>
+</body>
+</html>
